@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1762873118 source:d:\cd lab task 2\cd lab task 2\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+	<cctype>
+	<cstdlib>
+
